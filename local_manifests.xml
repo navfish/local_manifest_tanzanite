@@ -18,7 +18,7 @@
 
     <!-- Vendor -->
     <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="nx" revision="17" />
-    <project path="vendor/xiaomi/tanzanite" name="propietary_vendor_xiaomi_tanzanite" remote="nc-x" revision="seventeen" />
+    <project path="vendor/xiaomi/tanzanite" name="proprietary_vendor_xiaomi_tanzanite" remote="nc-x" revision="seventeen" />
 
     <!-- Hardware -->
     <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="nx" revision="17" />
