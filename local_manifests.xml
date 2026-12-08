@@ -6,11 +6,11 @@
     <remote name="nx"
             fetch="https://github.com/nathanzerogarage" />
 
+    <remote name="nc-x"
+            fetch="https://codeberg.org/nathannxx" />
+
     <remote name="halcyon"
             fetch="https://github.com/halcyonproject" />
-    
-    <remote name="halcyon-blobs"
-            fetch="https://git.hlcyn.org/halcyonlv" />
 
     <!-- Repos -->
     <project path="device/xiaomi/tanzanite-kernel" name="android_device_xiaomi_tanzanite-kernel" remote="nx" revision="vanilla" />
@@ -18,19 +18,13 @@
 
     <!-- Vendor -->
     <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="nx" revision="17" />
-    <project path="vendor/xiaomi/tanzanite" name="vendor_xiaomi_tanzanite" remote="halcyon-blobs" revision="17.0" />
-    <project path="vendor/mediatek/ims" name="vendor_mediatek_ims" remote="halcyon-blobs" revision="16.2" />
+    <project path="vendor/xiaomi/tanzanite" name="propietary_vendor_xiaomi_tanzanite" remote="nc-x" revision="seventeen" />
 
     <!-- Hardware -->
     <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="nx" revision="17" />
     <project path="hardware/mediatek" name="hardware_mediatek" remote="nav" revision="17.0" />
 
-    <!-- WPA3 fix -->
-    <remove-project path="external/wpa_supplicant_8" />
-    <project path="external/wpa_supplicant_8" name="external_wpa_supplicant_8" remote="nav" revision="lineage-24.0" />
-    <!-- Extras -->
-    <remove-project name="PixelOS-AOSP/android_packages_apps_Updater" />
-    <project path="packages/apps/Updater" name="android_packages_apps_Updater" remote="nav" revision="seventeen" />
+
 
 
 </manifest>
